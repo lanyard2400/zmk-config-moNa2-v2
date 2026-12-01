@@ -240,10 +240,10 @@
 
         SCROLL {
             bindings = <
-&kp EXCLAMATION  &kp DOUBLE_QUOTES  &kp UP_ARROW   &kp DOLLAR        &kp PERCENT                                &kp AMPERSAND  &kp SQT  &kp DOUBLE_QUOTES  &kp MINUS  &kp LS(INTERNATIONAL_3)
-&kp QUESTION     &kp LEFT_ARROW     &kp DOWN       &kp RIGHT         &kp TAB                     &kp LS(EQUAL)  &trans         &trans   &trans             &trans     &kp LBKT
-&kp HASH         &trans             &kp LESS_THAN  &kp GREATER_THAN  &kp LS(TAB)  &kp LG(TAB)    &kp MINUS      &trans         &trans   &trans             &trans     &kp RBKT
-&trans           &trans             &trans         &trans            &trans       &trans         &trans         &trans                                                &trans
+&kp EXCLAMATION  &kp LS(N2)      &kp HASH        &kp DOLLAR  &kp PERCENT                                &kp LS(N6)  &kp LS(N7)  &kp EQUAL  &kp MINUS  &kp LS(INTERNATIONAL_3)
+&kp QUESTION     &kp LEFT_ARROW  &kp UP_ARROW    &kp RIGHT   &kp TAB                     &kp LS(EQUAL)  &trans      &trans      &trans     &trans     &kp LBKT
+&kp HASH         &kp LEFT        &kp DOWN_ARROW  &kp RIGHT   &kp LS(TAB)  &kp LG(TAB)    &kp MINUS      &trans      &trans      &trans     &trans     &kp ASTERISK
+&trans           &trans          &trans          &trans      &trans       &trans         &trans         &trans                                        &trans
             >;
 
             sensor-bindings = <&inc_dec_kp C_AC_ZOOM_OUT C_AC_ZOOM_IN>;
