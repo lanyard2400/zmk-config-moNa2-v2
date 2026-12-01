@@ -111,7 +111,7 @@ layers:
   - {t: ▽, type: trans}
   - Sft+Gui+LEFT
   - Gui+Sft+RIGHT ARROW
-  - Gui+Sft+RIGHT
+  - Gui+Ctl+LEFT ARROW
   - Gui+Ctl+RIGHT
   - {t: ▽, type: trans}
   - Ctl+PAGE DOWN
