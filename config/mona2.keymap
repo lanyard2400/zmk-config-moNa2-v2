@@ -176,8 +176,8 @@
             bindings = <
 &kp Q                   &kp W         &kp E         &kp R             &kp T                                                          &kp Y          &kp U  &kp I      &kp O                     &kp P
 &kp A                   &kp S         &kp D         &kp F             &kp G                                  &mt PRINTSCREEN F7      &kp H          &kp J  &kp K      &alpha_lt_to_layer_0 5 L  &kp SQT
-&alpha_mt LEFT_SHIFT Z  &kp X         &kp C         &kp V             &kp B        &mkp MB1                  &mt F5 F10              &kp N          &kp M  &kp COMMA  &kp DOT                   &kp SLASH
-&kp LCTRL               &kp LEFT_WIN  &kp LEFT_ALT  &lt 1 LANGUAGE_2  &lt 6 SPACE  &lt_to_layer_0 3 ENTER    &lt_to_layer_0 2 LANG1  &kp BACKSPACE                                              &mt LEFT_SHIFT INT1
+&alpha_mt LEFT_SHIFT Z  &kp X         &kp C         &kp V             &kp B        &mkp MB1                  &mt F5 F10              &kp N          &kp M  &kp COMMA  &kp DOT                   &mt LEFT_SHIFT SLASH
+&kp LCTRL               &kp LEFT_WIN  &kp LEFT_ALT  &lt 1 LANGUAGE_2  &lt 6 SPACE  &lt_to_layer_0 3 ENTER    &lt_to_layer_0 2 LANG1  &kp BACKSPACE                                              &mt LEFT_CONTROL INT1
             >;
 
             sensor-bindings = <&scroll_up_down>;
@@ -196,10 +196,10 @@
 
         layer_3 {
             bindings = <
-&kp ESCAPE  &kp LC(PAGE_UP)     &kp LG(UP_ARROW)  &kp LC(PAGE_DOWN)  &trans                                          &trans    &trans          &kp UP_ARROW    &kp MINUS        &kp TILDE
-&kp ENTER   &kp LG(LEFT_ARROW)  &kp LG(DOWN)      &kp LG(RIGHT)      &kp LC(LG(LEFT))             &kp LC(PAGE_UP)    &kp HOME  &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &kp LEFT_BRACKET
-&trans      &kp LS(LG(LEFT))    &kp LG(LS(LEFT))  &kp LG(LS(RIGHT))  &kp LG(LC(RIGHT))  &trans    &kp LC(PAGE_DOWN)  &kp END   &kp DELETE      &kp PAGE_UP     &kp PAGE_DOWN    &kp RIGHT_BRACKET
-&trans      &trans              &trans            &trans             &trans             &trans    &trans             &trans                                                     &trans
+&kp ESCAPE  &kp LC(PAGE_UP)     &kp LG(UP_ARROW)         &kp LC(PAGE_DOWN)  &trans                                          &trans    &trans          &kp UP_ARROW    &kp MINUS        &kp TILDE
+&kp ENTER   &kp LG(LEFT_ARROW)  &kp LG(DOWN)             &kp LG(RIGHT)      &kp LC(LG(LEFT))             &kp LC(PAGE_UP)    &kp HOME  &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &kp LEFT_BRACKET
+&trans      &kp LS(LG(LEFT))    &kp LG(LS(RIGHT_ARROW))  &kp LG(LS(RIGHT))  &kp LG(LC(RIGHT))  &trans    &kp LC(PAGE_DOWN)  &kp END   &kp DELETE      &kp PAGE_UP     &kp PAGE_DOWN    &kp RIGHT_BRACKET
+&trans      &trans              &trans                   &trans             &trans             &trans    &trans             &trans                                                     &trans
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOL_DN C_VOL_UP>;
