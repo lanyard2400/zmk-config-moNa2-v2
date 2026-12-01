@@ -260,18 +260,18 @@ layers:
   - {t: ▽, type: trans}
   '6':
   - '!'
-  - '"'
-  - UP ARROW
+  - Sft+2
+  - '#'
   - $
   - '%'
-  - '&'
-  - ''''
-  - '"'
+  - Sft+6
+  - Sft+7
+  - '='
   - '-'
   - Sft+INTERNATIONAL 3
   - '?'
   - LEFT ARROW
-  - DOWN
+  - UP ARROW
   - RIGHT
   - TAB
   - Sft+=
@@ -281,9 +281,9 @@ layers:
   - {t: ▽, type: trans}
   - '['
   - '#'
-  - {t: ▽, type: trans}
-  - <
-  - '>'
+  - LEFT
+  - DOWN ARROW
+  - RIGHT
   - Sft+TAB
   - Gui+TAB
   - '-'
@@ -291,7 +291,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - ']'
+  - '*'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
