@@ -147,8 +147,8 @@ layers:
   - TAB
   - Sft+=
   - +
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - Sft+;
+  - Sft+'
   - {t: ▽, type: trans}
   - '-'
   - F1
