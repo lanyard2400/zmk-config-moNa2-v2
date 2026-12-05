@@ -276,7 +276,7 @@ layers:
   - TAB
   - Sft+=
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - PRINTSCREEN
   - {t: ▽, type: trans}
   - ;
   - '['
