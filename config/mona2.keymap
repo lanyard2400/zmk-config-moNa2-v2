@@ -49,12 +49,12 @@
         };
 
         op_gesture {
-            bindings = <&lt OP_GESTURE LA(TAB)>;
+            bindings = <&lt (7) LA(TAB)>;
             key-positions = <8 9>;
         };
 
         tab_gesture {
-            bindings = <&mo TAB_GESTURE>;
+            bindings = <&mo 8>;
             key-positions = <1 0>;
         };
     };
@@ -177,7 +177,7 @@
 &kp Q                   &kp W         &kp E         &kp R             &kp T                                                          &kp Y          &kp U  &kp I      &kp O                     &kp P
 &kp A                   &kp S         &kp D         &kp F             &kp G                                  &mt LG(LS(S)) F7        &kp H          &kp J  &kp K      &alpha_lt_to_layer_0 5 L  &kp SQT
 &alpha_mt LEFT_SHIFT Z  &kp X         &kp C         &kp V             &kp B        &mkp MB1                  &mt F5 F10              &kp N          &kp M  &kp COMMA  &kp DOT                   &mt LEFT_SHIFT SLASH
-&kp LCTRL               &kp LEFT_WIN  &kp LEFT_ALT  &lt 1 LANGUAGE_2  &lt 6 SPACE  &lt_to_layer_0 3 ENTER    &lt_to_layer_0 2 LANG1  &kp BACKSPACE                                              &mt LEFT_CONTROL INT1
+&kp LCTRL               &kp LEFT_WIN  &kp LEFT_ALT  &lt 1 LANGUAGE_2  &lt 6 SPACE  &lt_to_layer_0 4 ENTER    &lt_to_layer_0 2 LANG1  &kp BACKSPACE                                              &mt LEFT_CONTROL INT1
             >;
 
             sensor-bindings = <&scroll_up_down>;
@@ -205,23 +205,23 @@
             sensor-bindings = <&inc_dec_kp C_VOL_DN C_VOL_UP>;
         };
 
-        enter {
-            bindings = <
-&kp EXCLAMATION  &kp DOUBLE_QUOTES  &kp POUND          &kp DOLLAR  &kp PERCENT                               &kp AMPERSAND  &kp SQT            &kp AMPERSAND       &kp AT_SIGN  &kp DELETE
-&kp QUESTION     &kp TILDE          &kp DOUBLE_QUOTES  &kp SQT     &kp TAB                    &kp LS(EQUAL)  &kp PLUS       &kp LS(SEMICOLON)  &kp LS(APOSTROPHE)  &kp SLASH    &kp MINUS
-&kp F1           &kp F2             &kp F3             &kp F4      &kp LS(TAB)  &kp LA(F4)    &kp MINUS      &kp SEMICOLON  &kp MINUS          &kp SQT             &kp SLASH    &kp INT1
-&trans           &trans             &trans             &trans      &trans       &trans        &trans         &trans                                                             &trans
-            >;
-
-            sensor-bindings = <&scroll_up_down>;
-        };
-
         layer_4 {
             bindings = <
 &trans  &trans      &trans  &trans  &trans                         &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4
 &trans  &trans      &trans  &trans  &trans            &trans       &trans        &trans        &trans        &trans        &trans
 &trans  &bt BT_NXT  &trans  &trans  &trans  &trans    &bootloader  &trans        &trans        &trans        &trans        &bt BT_CLR
 &trans  &trans      &trans  &trans  &trans  &trans    &trans       &trans                                                  &bt BT_CLR_ALL
+            >;
+
+            sensor-bindings = <&scroll_up_down>;
+        };
+
+        enter {
+            bindings = <
+&kp EXCLAMATION  &kp LS(N7)  &kp POUND          &kp DOLLAR  &kp PERCENT                               &kp LS(NUMBER_6)  &kp LS(N7)         &kp AMPERSAND       &kp AT_SIGN  &kp DELETE
+&kp QUESTION     &kp TILDE   &kp DOUBLE_QUOTES  &kp SQT     &kp TAB                    &kp LS(EQUAL)  &kp PLUS          &kp LS(SEMICOLON)  &kp LS(APOSTROPHE)  &kp SLASH    &kp MINUS
+&kp F1           &kp F2      &kp F3             &kp F4      &kp LS(TAB)  &kp LA(F4)    &kp MINUS      &kp SEMICOLON     &kp MINUS          &kp SQT             &kp SLASH    &kp INT1
+&trans           &trans      &trans             &trans      &trans       &trans        &trans         &trans                                                                &trans
             >;
 
             sensor-bindings = <&scroll_up_down>;
