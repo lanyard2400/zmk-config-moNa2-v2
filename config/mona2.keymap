@@ -175,7 +175,7 @@
         default_layer {
             bindings = <
 &kp Q                   &kp W         &kp E         &kp R             &kp T                                                          &kp Y          &kp U  &kp I      &kp O                     &kp P
-&kp A                   &kp S         &kp D         &kp F             &kp G                                  &mt PRINTSCREEN F7      &kp H          &kp J  &kp K      &alpha_lt_to_layer_0 5 L  &kp SQT
+&kp A                   &kp S         &kp D         &kp F             &kp G                                  &mt LG(LS(S)) F7        &kp H          &kp J  &kp K      &alpha_lt_to_layer_0 5 L  &kp SQT
 &alpha_mt LEFT_SHIFT Z  &kp X         &kp C         &kp V             &kp B        &mkp MB1                  &mt F5 F10              &kp N          &kp M  &kp COMMA  &kp DOT                   &mt LEFT_SHIFT SLASH
 &kp LCTRL               &kp LEFT_WIN  &kp LEFT_ALT  &lt 1 LANGUAGE_2  &lt 6 SPACE  &lt_to_layer_0 3 ENTER    &lt_to_layer_0 2 LANG1  &kp BACKSPACE                                              &mt LEFT_CONTROL INT1
             >;
