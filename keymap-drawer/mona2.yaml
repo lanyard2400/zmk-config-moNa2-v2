@@ -260,7 +260,7 @@ layers:
   - {t: ▽, type: trans}
   '6':
   - '!'
-  - '['
+  - Sft+7
   - Sft+3
   - $
   - '%'
@@ -278,7 +278,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - ;
   - '['
   - '#'
   - LEFT
