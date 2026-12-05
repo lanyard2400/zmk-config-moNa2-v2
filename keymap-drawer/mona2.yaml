@@ -16,7 +16,7 @@ layers:
   - D
   - F
   - G
-  - {t: F7, h: PRINTSCREEN}
+  - {t: F7, h: Gui+Sft+S}
   - H
   - J
   - K
