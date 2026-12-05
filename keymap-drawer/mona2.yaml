@@ -149,7 +149,7 @@ layers:
   - +
   - Sft+;
   - Sft+'
-  - {t: ▽, type: trans}
+  - /
   - '-'
   - F1
   - F2
