@@ -218,10 +218,10 @@
 
         enter {
             bindings = <
-&kp EXCLAMATION  &kp LS(N7)  &kp POUND          &kp DOLLAR  &kp PERCENT                               &kp LS(NUMBER_6)  &kp LS(N7)         &kp AMPERSAND       &kp AT_SIGN  &kp DELETE
-&kp QUESTION     &kp TILDE   &kp DOUBLE_QUOTES  &kp SQT     &kp TAB                    &kp LS(EQUAL)  &kp PLUS          &kp LS(SEMICOLON)  &kp LS(APOSTROPHE)  &kp SLASH    &kp MINUS
-&kp F1           &kp F2      &kp F3             &kp F4      &kp LS(TAB)  &kp LA(F4)    &kp MINUS      &kp SEMICOLON     &kp MINUS          &kp SQT             &kp SLASH    &kp INT1
-&trans           &trans      &trans             &trans      &trans       &trans        &trans         &trans                                                                &trans
+&kp EXCLAMATION  &kp LS(N7)  &kp POUND          &kp DOLLAR  &kp PERCENT                               &kp LS(NUMBER_6)  &kp LS(N7)         &kp AMPERSAND       &kp MINUS  &kp DELETE
+&kp QUESTION     &kp TILDE   &kp DOUBLE_QUOTES  &kp SQT     &kp TAB                    &kp LS(MINUS)  &kp PLUS          &kp LS(SEMICOLON)  &kp LS(APOSTROPHE)  &kp SLASH  &kp LS(MINUS)
+&kp F1           &kp F2      &kp F3             &kp F4      &kp LS(TAB)  &kp LA(F4)    &kp MINUS      &kp SEMICOLON     &kp MINUS          &kp SQT             &kp SLASH  &kp INT1
+&trans           &trans      &trans             &trans      &trans       &trans        &trans         &trans                                                              &trans
             >;
 
             sensor-bindings = <&scroll_up_down>;
