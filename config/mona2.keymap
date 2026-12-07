@@ -196,10 +196,10 @@
 
         layer_3 {
             bindings = <
-&kp ESCAPE  &kp LC(PAGE_UP)     &kp LG(UP_ARROW)         &kp LC(PAGE_DOWN)       &trans                                          &trans    &trans          &kp UP_ARROW    &kp MINUS        &kp TILDE
-&kp ENTER   &kp LG(LEFT_ARROW)  &kp LG(DOWN)             &kp LG(RIGHT)           &kp LC(LG(LEFT))             &kp LC(PAGE_UP)    &kp HOME  &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &kp LEFT_BRACKET
-&trans      &kp LS(LG(LEFT))    &kp LG(LS(RIGHT_ARROW))  &kp LG(LC(LEFT_ARROW))  &kp LG(LC(RIGHT))  &trans    &kp LC(PAGE_DOWN)  &kp END   &kp DELETE      &kp PAGE_UP     &kp PAGE_DOWN    &kp RIGHT_BRACKET
-&trans      &trans              &trans                   &trans                  &trans             &trans    &trans             &trans                                                     &trans
+&kp ESCAPE  &kp LC(PAGE_UP)     &kp LG(UP_ARROW)         &kp LC(PAGE_DOWN)       &trans                                              &trans    &trans                  &kp LEFT_ARROW  &kp RIGHT                &kp TILDE
+&kp ENTER   &kp LG(LEFT_ARROW)  &kp LG(DOWN)             &kp LG(RIGHT)           &kp LC(LG(LEFT))                 &kp LC(PAGE_UP)    &kp HOME  &kp LS(LG(LEFT_ARROW))  &kp DOWN_ARROW  &kp LS(LG(RIGHT_ARROW))  &kp LEFT_BRACKET
+&trans      &kp LS(LG(LEFT))    &kp LG(LS(RIGHT_ARROW))  &kp LG(LC(LEFT_ARROW))  &kp LG(LC(RIGHT))  &kp ESCAPE    &kp LC(PAGE_DOWN)  &kp END   &kp DELETE              &kp PAGE_UP     &kp PAGE_DOWN            &kp RIGHT_BRACKET
+&trans      &trans              &trans                   &trans                  &trans             &trans        &trans             &trans                                                                     &trans
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOL_DN C_VOL_UP>;
@@ -240,9 +240,9 @@
 
         SCROLL {
             bindings = <
-&kp EXCLAMATION  &kp LS(N2)      &kp LS(N3)      &kp DOLLAR  &kp PERCENT                                &kp LS(N6)  &kp LS(N9)             &kp LS(N0)         &kp MINUS         &kp LS(INTERNATIONAL_3)
+&kp EXCLAMATION  &kp LS(N2)      &kp LS(N3)      &kp DOLLAR  &kp PERCENT                                &kp LS(N6)  &kp LS(N8)             &kp LS(N9)         &kp MINUS         &kp LS(INTERNATIONAL_3)
 &kp QUESTION     &kp LEFT_ARROW  &kp UP_ARROW    &kp RIGHT   &kp TAB                     &kp LS(EQUAL)  &trans      &kp RIGHT_BRACKET      &kp BACKSLASH      &kp LEFT_BRACKET  &kp SEMICOLON
-&kp HASH         &kp LEFT        &kp DOWN_ARROW  &kp RIGHT   &kp LS(TAB)  &kp LG(TAB)    &kp MINUS      &trans      &kp LS(RIGHT_BRACKET)  &kp LS(BACKSLASH)  &trans            &kp LS(INTERNATIONAL_1)
+&kp HASH         &kp LEFT        &kp DOWN_ARROW  &kp RIGHT   &kp LS(TAB)  &kp LG(TAB)    &kp LS(MINUS)  &trans      &kp LS(RIGHT_BRACKET)  &kp LS(BACKSLASH)  &trans            &kp LS(INTERNATIONAL_1)
 &trans           &trans          &trans          &trans      &trans       &trans         &trans         &trans                                                                  &trans
             >;
 
